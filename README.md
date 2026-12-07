@@ -149,7 +149,7 @@ docker ps
 which should give you output that looks something like this:
 
     CONTAINER ID   IMAGE                       COMMAND                  CREATED        STATUS       PORTS                                   NAMES
-    d4a1424d9375   unidata/tdm-docker:5.10   "/entrypoint.sh tdm.…"   5 weeks ago    Up 5 weeks                                           tdm
+    d4a1424d9375   unidata/tdm-docker:5.12   "/entrypoint.sh tdm.…"   5 weeks ago    Up 5 weeks                                           tdm
 
 
 <a id="h-BA871A11"></a>
@@ -168,7 +168,7 @@ version: '3'
 
 services:
   tdm:
-    image: unidata/tdm-docker:5.11
+    image: unidata/tdm-docker:5.12
     container_name: tdm
     volumes:
       - /path/to/your/thredds/directory:/usr/local/tomcat/content/thredds
